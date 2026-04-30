@@ -24,3 +24,12 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Highlighting for the current BST line in Monaco */
+.bst-active-line {
+  background-color: rgba(52, 211, 153, 0.16) !important;
+}
+
+.bst-active-line-margin {
+  border-left: 2px solid rgba(52, 211, 153, 0.9);
+}
